@@ -1,0 +1,33 @@
+
+# AI Movie Recommendation System
+
+## Project Overview
+This project recommends movies using patterns in user ratings.
+
+## Technology Used
+- Python
+- Google Colab
+- Pandas and NumPy
+- SciPy
+- Scikit-learn
+- MovieLens Small Dataset
+
+## How It Works
+1. Loads movie and user-rating data.
+2. Creates a user-movie rating matrix.
+3. Applies Singular Value Decomposition (SVD).
+4. Uses cosine similarity to compare movies.
+5. Displays movie recommendations through an interactive interface.
+
+## Project Features
+- Movie selection dropdown
+- Adjustable recommendation count
+- Five or more movie recommendations
+- Similarity scores
+
+## Dataset
+MovieLens Small Dataset:
+https://grouplens.org/datasets/movielens/
+
+## Author
+MSAI 631 - Human Computer Interaction
